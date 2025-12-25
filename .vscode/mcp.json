@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "Sentry": {
+      "url": "https://mcp.sentry.dev/mcp/jsmastery-0d/rss_native_foodapp",
+      "type": "http"
+    }
+  }
+}
