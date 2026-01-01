@@ -16,11 +16,11 @@ export interface Category extends Models.Document {
     description: string;
 }
 
-export interface User extends Models.Document {
+export interface User extends Model.Document  {
     $id:string,
     name: string;
     email: string;
-    avatar: string;
+    avatar?: string;
     phone?:string;
     city?:string;
     homeAddress?:string;
